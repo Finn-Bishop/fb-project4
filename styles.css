@@ -92,6 +92,16 @@ body {
   font-size: 17px;
 }
 
+/* Equal-width digits, so times line up and don't jitter */
+.value,
+.time {
+  font-variant-numeric: tabular-nums;
+}
+
+.time {
+  color: var(--slate);
+}
+
 .prompt {
   font-size: 20px;
   line-height: 1.3;
@@ -162,24 +172,50 @@ button.pill:focus-visible {
   text-align: right;
 }
 
-.guesses {
+/* Two small cards side by side */
+.card-pair {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.card-pair > .card {
+  flex: 1;
+  padding: 10px 14px;
+}
+
+/* Rows of guesses and attempts */
+.list {
   padding: 4px 14px;
   list-style: none;
 }
 
-.guesses li {
+.list li {
   display: flex;
-  justify-content: space-between;
+  align-items: baseline;
   gap: 12px;
-  padding: 10px 0;
+  padding: 6px 0;
+  font-size: 15px;
 }
 
-.guesses li + li {
+.list li > :first-child {
+  flex: 1;
+}
+
+.list li + li {
   border-top: 1px solid var(--border);
 }
 
 .result {
+  min-width: 54px;
   font-weight: 700;
+  text-align: right;
+}
+
+/* Show about three attempts; the rest scroll */
+.attempts {
+  max-height: 124px;
+  overflow-y: auto;
 }
 
 /* Map */

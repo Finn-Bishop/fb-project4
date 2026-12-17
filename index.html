@@ -39,11 +39,26 @@
             <p id="wrong-count" class="value"></p>
           </div>
         </div>
+        <div class="card-pair">
+          <div class="card">
+            <p class="label">Time</p>
+            <p id="timer" class="value" role="timer"></p>
+          </div>
+          <div class="card">
+            <p class="label">High score</p>
+            <p id="high-score" class="value"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="attempts-section" hidden>
+        <h2 class="bar">Previous attempts <span id="attempts-count" class="badge"></span></h2>
+        <ol id="attempts" class="card list attempts"></ol>
       </section>
 
       <section id="guesses-section" hidden>
         <h2 class="bar">Guesses</h2>
-        <ol id="guesses" class="card guesses"></ol>
+        <ol id="guesses" class="card list"></ol>
       </section>
     </div>
   </aside>
