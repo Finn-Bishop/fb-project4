@@ -1,6 +1,4 @@
-# Project 2 - Finn Bishop - COMP 484
-
-Please scroll down to view unique methods.  
+# Project 4 - Finn Bishop - COMP 484
 
 ## 🚀 Live Demo
 
